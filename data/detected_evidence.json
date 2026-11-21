@@ -63964,5 +63964,39 @@
         "code_snippet": "code = app.exec()"
       }
     ]
+  },
+  {
+    "package_name": "mcp-server-sila",
+    "checked_at": "2026-11-21T22:28:08.599325",
+    "download_url": "https://files.pythonhosted.org/packages/67/78/c019b1e81f401a08fb9f88bf24b55959150a901f8c670c33551465700134/mcp_server_sila-0.0.3.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "mcp_server_sila-0.0.3/src/mcp_server_sila/promote.py",
+        "line": 653,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(compile(source, f\"<promoted:{name}>\", \"exec\"), globals_dict, namespace)  # noqa: S102"
+      },
+      {
+        "file": "mcp_server_sila-0.0.3/src/mcp_server_sila/values.py",
+        "line": 240,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "return base64.b64decode(value, validate=True)"
+      }
+    ]
+  },
+  {
+    "package_name": "agent-replay-fixtures",
+    "checked_at": "2026-11-21T22:28:09.390090",
+    "download_url": "https://files.pythonhosted.org/packages/12/32/7d44ea180d589978a38af6a245ddbb856b757724fed4df6c210a1cf3ded3/agent_replay_fixtures-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "agent_replay_fixtures-0.1.0/tests/test_core.py",
+        "line": 78,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with patch.object(socket.socket, \"connect\", side_effect=AssertionError(\"network access attempted\")):"
+      }
+    ]
   }
 ]
