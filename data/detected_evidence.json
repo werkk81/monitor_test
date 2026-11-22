@@ -63998,5 +63998,153 @@
         "code_snippet": "with patch.object(socket.socket, \"connect\", side_effect=AssertionError(\"network access attempted\")):"
       }
     ]
+  },
+  {
+    "package_name": "slopdam",
+    "checked_at": "2026-11-22T22:52:15.596490",
+    "download_url": "https://files.pythonhosted.org/packages/0c/2c/9239352b0f840be6183afe7abd95b9aacbf6989e48a36f78d996f0542899/slopdam-0.2.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "slopdam-0.2.0/tests/test_fix_config.py",
+        "line": 46,
+        "keyword_detected": "eval(",
+        "code_snippet": "assert ast.literal_eval('\"\\\\\"인용\\\\\" 테스트...\"') == '\"인용\" 테스트...'"
+      }
+    ]
+  },
+  {
+    "package_name": "adb-harness",
+    "checked_at": "2026-11-22T22:52:15.972259",
+    "download_url": "https://files.pythonhosted.org/packages/79/26/d05ab7e160b97ff7269292517963382f7b2bf14a9685d87c13ecae4fbb0f/adb_harness-0.2.1.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "adb_harness-0.2.1/adb_harness/connect.py",
+        "line": 100,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "probe = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)"
+      }
+    ]
+  },
+  {
+    "package_name": "symintegral",
+    "checked_at": "2026-11-22T22:52:16.081635",
+    "download_url": "https://files.pythonhosted.org/packages/4d/12/f0f594bc4d2af11398728b5afdf5b712169c3a41a8b15f0f0a52992640a8/symintegral-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "symintegral-0.1.0/symintegral/codegen/generate.py",
+        "line": 144,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(HEADER + source, namespace)"
+      },
+      {
+        "file": "symintegral-0.1.0/tests/test_timeout.py",
+        "line": 66,
+        "keyword_detected": "eval(",
+        "code_snippet": "run_with_timeout(lambda: sage().maxima.eval("
+      }
+    ]
+  },
+  {
+    "package_name": "rb-serp",
+    "checked_at": "2026-11-22T22:52:16.249565",
+    "download_url": "https://files.pythonhosted.org/packages/ad/b6/c619d6b4d0e18f95ee9eaf27cea9ec414099fab55950d7155e3336c05b55/rb_serp-0.8.7.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "rb_serp-0.8.7/tests/test_contracts.py",
+        "line": 260,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "real_getaddrinfo, real_connect = socket.getaddrinfo, socket.socket.connect"
+      },
+      {
+        "file": "rb_serp-0.8.7/tests/test_contracts.py",
+        "line": 275,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "mp.setattr(socket.socket, \"connect\", connect)"
+      },
+      {
+        "file": "rb_serp-0.8.7/tests/test_detach.py",
+        "line": 128,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "def zombie() -> subprocess.Popen[bytes]:"
+      },
+      {
+        "file": "rb_serp-0.8.7/tests/test_detach.py",
+        "line": 130,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "child = subprocess.Popen([\"true\"])  # noqa: S607"
+      },
+      {
+        "file": "rb_serp-0.8.7/tests/test_detach.py",
+        "line": 144,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "child = subprocess.Popen(py(\"import time; time.sleep(60)\"))  # noqa: S603"
+      },
+      {
+        "file": "rb_serp-0.8.7/tests/test_detach.py",
+        "line": 154,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "supervisor = subprocess.Popen(py(\"import time; time.sleep(60)\"), start_new_session=True)  # noqa: S603"
+      }
+    ]
+  },
+  {
+    "package_name": "rb-semkit",
+    "checked_at": "2026-11-22T22:52:16.614197",
+    "download_url": "https://files.pythonhosted.org/packages/9b/6b/92edce3f8e1cd5bf81c2928dc6211026ee9bd6dcf90276a511ac073d13be/rb_semkit-0.2.5.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "rb_semkit-0.2.5/src/rb_semkit/__init__.py",
+        "line": 25,
+        "keyword_detected": "eval(",
+        "code_snippet": "return list(ast.literal_eval(node.value))"
+      },
+      {
+        "file": "rb_semkit-0.2.5/tests/test_contracts.py",
+        "line": 257,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "real_getaddrinfo, real_connect = socket.getaddrinfo, socket.socket.connect"
+      },
+      {
+        "file": "rb_semkit-0.2.5/tests/test_contracts.py",
+        "line": 272,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "mp.setattr(socket.socket, \"connect\", connect)"
+      },
+      {
+        "file": "rb_semkit-0.2.5/tests/test_detach.py",
+        "line": 128,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "def zombie() -> subprocess.Popen[bytes]:"
+      },
+      {
+        "file": "rb_semkit-0.2.5/tests/test_detach.py",
+        "line": 130,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "child = subprocess.Popen([\"true\"])  # noqa: S607"
+      },
+      {
+        "file": "rb_semkit-0.2.5/tests/test_detach.py",
+        "line": 144,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "child = subprocess.Popen(py(\"import time; time.sleep(60)\"))  # noqa: S603"
+      },
+      {
+        "file": "rb_semkit-0.2.5/tests/test_detach.py",
+        "line": 154,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "supervisor = subprocess.Popen(py(\"import time; time.sleep(60)\"), start_new_session=True)  # noqa: S603"
+      },
+      {
+        "file": "rb_semkit-0.2.5/tests/pipeline/test_refusals.py",
+        "line": 119,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "semkit_cli = subprocess.Popen(  # noqa: S603"
+      }
+    ]
   }
 ]
