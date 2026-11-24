@@ -64146,5 +64146,577 @@
         "code_snippet": "semkit_cli = subprocess.Popen(  # noqa: S603"
       }
     ]
+  },
+  {
+    "package_name": "sra-riskgate-cloud",
+    "checked_at": "2026-11-24T03:29:17.729373",
+    "download_url": "https://files.pythonhosted.org/packages/ab/ac/7bcfe1255a38c86edbb5c130800a05b6dcf8b37bcd6d9c4ed1f0cfbe9632/sra_riskgate_cloud-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "sra_riskgate_cloud-0.1.0/tests/test_cloud.py",
+        "line": 289,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "req = json.loads(base64.b64decode(r.headers[\"payment-required\"]))"
+      },
+      {
+        "file": "sra_riskgate_cloud-0.1.0/tests/test_cloud.py",
+        "line": 296,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "req = json.loads(base64.b64decode(http.post(\"/v1/x402/check\", json=PAY).headers[\"payment-required\"]))"
+      }
+    ]
+  },
+  {
+    "package_name": "ge150-linux",
+    "checked_at": "2026-11-24T03:29:18.058782",
+    "download_url": "https://files.pythonhosted.org/packages/14/ee/83f817fd645f076ae12a1fe815f63f2e249b5ea973d4a4836db67c200d4d/ge150_linux-0.4.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/services/tone_agent.py",
+        "line": 65,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "_RUNNING: set[subprocess.Popen[str]] = set()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/services/tone_agent.py",
+        "line": 71,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "process = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=subprocess.PIPE,"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/ai_chat.py",
+        "line": 322,
+        "keyword_detected": "exec(",
+        "code_snippet": "GuitarDialog(self.guitars, provider, model, self).exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/ai_chat.py",
+        "line": 327,
+        "keyword_detected": "exec(",
+        "code_snippet": "AiPermissionsDialog(self).exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/ai_chat.py",
+        "line": 530,
+        "keyword_detected": "exec(",
+        "code_snippet": "box.exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/ai_host.py",
+        "line": 94,
+        "keyword_detected": "exec(",
+        "code_snippet": "dialog.exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/app.py",
+        "line": 72,
+        "keyword_detected": "exec(",
+        "code_snippet": "code = app.exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/main_window.py",
+        "line": 512,
+        "keyword_detected": "exec(",
+        "code_snippet": "box.exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/main_window.py",
+        "line": 544,
+        "keyword_detected": "exec(",
+        "code_snippet": "IrDialog(self.editor, self.runner, self).exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/main_window.py",
+        "line": 548,
+        "keyword_detected": "exec(",
+        "code_snippet": "ExpDialog(self.editor, self).exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/main_window.py",
+        "line": 551,
+        "keyword_detected": "exec(",
+        "code_snippet": "SettingsDialog(self.editor, self).exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/main_window.py",
+        "line": 557,
+        "keyword_detected": "exec(",
+        "code_snippet": "AboutDialog(self.state, connection, self).exec()"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/preset_list.py",
+        "line": 133,
+        "keyword_detected": "exec(",
+        "code_snippet": "menu.exec(self.list.mapToGlobal(pos))"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/scale.py",
+        "line": 68,
+        "keyword_detected": "exec(",
+        "code_snippet": "_exec(factor)"
+      },
+      {
+        "file": "ge150_linux-0.4.0/src/ge150/ui/scale.py",
+        "line": 79,
+        "keyword_detected": "exec(",
+        "code_snippet": "def _exec(factor: float) -> None:"
+      },
+      {
+        "file": "ge150_linux-0.4.0/tests/test_tone3000.py",
+        "line": 101,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with socket.socket() as s:"
+      }
+    ]
+  },
+  {
+    "package_name": "swarm-sim-tools",
+    "checked_at": "2026-11-24T03:29:18.548770",
+    "download_url": "https://files.pythonhosted.org/packages/cf/9d/174a45a48426817040021bcda781838067d2f2149f6dee0beb920cc667b0/swarm_sim_tools-1.1.3.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "swarm_sim_tools-1.1.3/ns3_tool/change_plan.py",
+        "line": 751,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "text = base64.b64decode(out).decode()"
+      },
+      {
+        "file": "swarm_sim_tools-1.1.3/tests/test_scenario_check.py",
+        "line": 3611,
+        "keyword_detected": "eval(",
+        "code_snippet": "value = eval(tok.string)  # a literal, read from our own source"
+      }
+    ]
+  },
+  {
+    "package_name": "async-gepa",
+    "checked_at": "2026-11-24T03:29:18.702816",
+    "download_url": "https://files.pythonhosted.org/packages/98/c0/d5d1dd2bdf67ad31e1553b9b5c112fc0a80d6ade8822502f7493bbce32fb/async_gepa-0.1.0a1.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/adapters/anymaths_adapter/anymaths_adapter.py",
+        "line": 108,
+        "keyword_detected": "eval(",
+        "code_snippet": "assistant_response = ast.literal_eval(response.choices[0].message.content.strip())"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/adapters/dspy_full_program_adapter/full_program_adapter.py",
+        "line": 149,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(candidate_src, context)  # expose to current namespace"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/adapters/generic_rag_adapter/evaluation_metrics.py",
+        "line": 16,
+        "keyword_detected": "eval(",
+        "code_snippet": "def evaluate_retrieval(self, retrieved_docs: list[dict[str, Any]], relevant_doc_ids: list[str]) -> dict[str, float]:"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/adapters/generic_rag_adapter/generic_rag_adapter.py",
+        "line": 270,
+        "keyword_detected": "eval(",
+        "code_snippet": "retrieval_metrics = self.evaluator.evaluate_retrieval("
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/adapters/mcp_adapter/mcp_client.py",
+        "line": 78,
+        "keyword_detected": "exec(",
+        "code_snippet": "self.process = await asyncio.create_subprocess_exec("
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/examples/anymaths-bench/eval_default.py",
+        "line": 97,
+        "keyword_detected": "eval(",
+        "code_snippet": "assistant_response = ast.literal_eval(response.choices[0].message.content.strip())"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/gskill/gskill/evaluate/claude_code.py",
+        "line": 571,
+        "keyword_detected": "exec(",
+        "code_snippet": "def run_exec():"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/oa/engines/autoresearch.py",
+        "line": 107,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "proc: subprocess.Popen[str]"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/oa/engines/autoresearch.py",
+        "line": 125,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "proc = subprocess.Popen(cmd, **popen_kwargs)"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/oa/engines/autoresearch.py",
+        "line": 148,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "def _signal_claude_process(proc: subprocess.Popen[str], sig: int) -> None:"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/oa/engines/best_of_n.py",
+        "line": 199,
+        "keyword_detected": "eval(",
+        "code_snippet": "# Snapshot cost *after* both the LM call and the eval(s) for this"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/utils/code_execution.py",
+        "line": 65,
+        "keyword_detected": "exec(",
+        "code_snippet": "\"\"\"Execute code in the current process using exec(). Fast but less isolated.\"\"\""
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/utils/code_execution.py",
+        "line": 280,
+        "keyword_detected": "exec(",
+        "code_snippet": "\"\"\"Execute code in the current process using exec().\"\"\""
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/utils/code_execution.py",
+        "line": 316,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(code, context)"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/utils/code_execution.py",
+        "line": 473,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(_code, _context)"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/src/async_gepa/utils/code_execution.py",
+        "line": 519,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "process = subprocess.Popen("
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_code_execution.py",
+        "line": 43,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "child = subprocess.Popen([sys.executable, \"-c\", \"import time; time.sleep(120)\"])"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_dspy_full_program_adapter.py",
+        "line": 671,
+        "keyword_detected": "eval(",
+        "code_snippet": "return str(eval(x, {\"__builtins__\": {}}, {}))"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_dspy_full_program_adapter.py",
+        "line": 710,
+        "keyword_detected": "eval(",
+        "code_snippet": "return str(eval(x, {\"__builtins__\": {}}, {}))"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_dspy_full_program_adapter.py",
+        "line": 728,
+        "keyword_detected": "eval(",
+        "code_snippet": "return str(eval(x, {\"__builtins__\": {}}, {}))"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 32,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 47,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 86,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 98,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 108,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 129,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 156,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 164,
+        "keyword_detected": "eval(",
+        "code_snippet": "def run_eval(idx: int):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 199,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 233,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 244,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 255,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 267,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 280,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 296,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 322,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 343,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 361,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 378,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 405,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 421,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 444,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 456,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, example=None, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 467,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 479,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_evaluator_wrapper.py",
+        "line": 491,
+        "keyword_detected": "eval(",
+        "code_snippet": "def my_eval(candidate, **kwargs):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_image.py",
+        "line": 27,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "_TINY_PNG_BYTES = base64.b64decode(_TINY_PNG_B64)"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_image.py",
+        "line": 102,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "assert base64.b64decode(encoded) == _TINY_PNG_BYTES"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_langchain_adapter.py",
+        "line": 102,
+        "keyword_detected": "eval(",
+        "code_snippet": "def _simple_eval(example, state):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_adaptive_sequential.py",
+        "line": 277,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", return_value=proc),"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 35,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "\"\"\"Stands in for subprocess.Popen: the engine polls until done, then communicates.\"\"\""
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 103,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "original_popen = subprocess.Popen"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 114,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "def launch_child(_: list[str], **kwargs: object) -> subprocess.Popen[str]:"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 119,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=launch_child):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 131,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "original_popen = subprocess.Popen"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 147,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "f\"pid = subprocess.Popen({grandchild_command!r}).pid; \""
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 153,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "def launch_child(_: list[str], **kwargs: object) -> subprocess.Popen[str]:"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 164,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=launch_child):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 183,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", return_value=_HangingFakePopen()):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 195,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", return_value=_HangingFakePopen()):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 240,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=capture_popen):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 263,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=fake_popen):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 292,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=fake_popen):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 316,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=fake_popen):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 340,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=fake_popen):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 364,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=fake_popen):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 414,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=fake_popen):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_autoresearch_engine.py",
+        "line": 458,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "with patch(\"async_gepa.oa.engines.autoresearch.subprocess.Popen\", side_effect=fake_popen):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_batch_eval.py",
+        "line": 27,
+        "keyword_detected": "eval(",
+        "code_snippet": "def _eval(candidate, example=None, opt_state=None):"
+      },
+      {
+        "file": "async_gepa-0.1.0a1/tests/test_optimize_anything_eval_server.py",
+        "line": 53,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with socket.socket() as listener:"
+      }
+    ]
   }
 ]
