@@ -64718,5 +64718,83 @@
         "code_snippet": "with socket.socket() as listener:"
       }
     ]
+  },
+  {
+    "package_name": "clearfills",
+    "checked_at": "2026-11-25T01:38:40.398417",
+    "download_url": "https://files.pythonhosted.org/packages/ae/dd/62d60b5b112d31b932fc5e502a654cde5602259f9143fecce4068c48d144/clearfills-0.5.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "clearfills-0.5.0/packages/risk-firewall/src/clearfills_firewall/attestation.py",
+        "line": 224,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "raw_sig = base64.b64decode(attestation.signature_b64.encode(\"ascii\"), validate=True)"
+      }
+    ]
+  },
+  {
+    "package_name": "pyboxbuilder",
+    "checked_at": "2026-11-25T01:38:41.297087",
+    "download_url": "https://files.pythonhosted.org/packages/ed/68/028e9e9169b28dc2b2c5ff2b27baebcfa78d27cbea48df8bcb027efd8752/pyboxbuilder-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "pyboxbuilder-0.1.0/pyboxbuilder/lid/decorate.py",
+        "line": 498,
+        "keyword_detected": "eval(",
+        "code_snippet": "local = np.array(ast.literal_eval(m_mat.group(1)), dtype=float)"
+      }
+    ]
+  },
+  {
+    "package_name": "nanopynq",
+    "checked_at": "2026-11-25T01:38:42.382825",
+    "download_url": "https://files.pythonhosted.org/packages/62/ec/61c70d93e757150683355dbafb72343605f010b39fdc31716b92be8c6ae7/nanopynq-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "nanopynq-0.1.0/src/nanopynq/build/collect.py",
+        "line": 56,
+        "keyword_detected": "eval(",
+        "code_snippet": "def _eval(node, env: dict):"
+      },
+      {
+        "file": "nanopynq-0.1.0/src/nanopynq/build/collect.py",
+        "line": 64,
+        "keyword_detected": "eval(",
+        "code_snippet": "return _OPS[type(node.op)](_eval(node.left, env), _eval(node.right, env))"
+      },
+      {
+        "file": "nanopynq-0.1.0/src/nanopynq/build/collect.py",
+        "line": 66,
+        "keyword_detected": "eval(",
+        "code_snippet": "return _OPS[type(node.ops[0])](_eval(node.left, env), _eval(node.comparators[0], env))"
+      },
+      {
+        "file": "nanopynq-0.1.0/src/nanopynq/build/collect.py",
+        "line": 68,
+        "keyword_detected": "eval(",
+        "code_snippet": "return _eval(node.body, env) if _eval(node.test, env) else _eval(node.orelse, env)"
+      },
+      {
+        "file": "nanopynq-0.1.0/src/nanopynq/build/collect.py",
+        "line": 70,
+        "keyword_detected": "eval(",
+        "code_snippet": "return -_eval(node.operand, env)"
+      },
+      {
+        "file": "nanopynq-0.1.0/src/nanopynq/build/collect.py",
+        "line": 72,
+        "keyword_detected": "eval(",
+        "code_snippet": "return len(_eval(node.args[0], env))"
+      },
+      {
+        "file": "nanopynq-0.1.0/src/nanopynq/build/collect.py",
+        "line": 83,
+        "keyword_detected": "eval(",
+        "code_snippet": "return _eval(tree.body, env)"
+      }
+    ]
   }
 ]
