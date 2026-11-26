@@ -64796,5 +64796,191 @@
         "code_snippet": "return _eval(tree.body, env)"
       }
     ]
+  },
+  {
+    "package_name": "axiom-scan",
+    "checked_at": "2026-11-26T01:11:28.765611",
+    "download_url": "https://files.pythonhosted.org/packages/d4/32/687c96dcfedac5a4ff4cbc310a24cee34d60bbb2003db1cad5a9c7084618/axiom_scan-0.6.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/ast_scanner.py",
+        "line": 48,
+        "keyword_detected": "eval(",
+        "code_snippet": "# eval() / exec() — a sink, not an attack; tool-level detectors escalate it"
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/ast_scanner.py",
+        "line": 48,
+        "keyword_detected": "exec(",
+        "code_snippet": "# eval() / exec() — a sink, not an attack; tool-level detectors escalate it"
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/ast_scanner.py",
+        "line": 110,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "elif func_name in (\"base64.b64decode\", \"base64.decodebytes\", \"codecs.decode\"):"
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/live_scanner.py",
+        "line": 204,
+        "keyword_detected": "exec(",
+        "code_snippet": "asyncio.create_subprocess_exec("
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/py_extractor.py",
+        "line": 120,
+        "keyword_detected": "eval(",
+        "code_snippet": "return ast.literal_eval(node)"
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/semgrep_scanner.py",
+        "line": 31,
+        "keyword_detected": "eval(",
+        "code_snippet": "- pattern: eval(...)"
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/semgrep_scanner.py",
+        "line": 32,
+        "keyword_detected": "exec(",
+        "code_snippet": "- pattern: exec(...)"
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/semgrep_scanner.py",
+        "line": 44,
+        "keyword_detected": "exec(",
+        "code_snippet": "- pattern: child_process.exec($CMD)"
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/semgrep_scanner.py",
+        "line": 94,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "- pattern: base64.b64decode(...)"
+      },
+      {
+        "file": "axiom_scan-0.6.0/app/analysis/threat_model/system_model.py",
+        "line": 225,
+        "keyword_detected": "eval(",
+        "code_snippet": "r\"\\beval(?:uates?)? (?:python|javascript|js|code)\\b\"],"
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 517,
+        "keyword_detected": "eval(",
+        "code_snippet": "def test_detects_eval(self):"
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 518,
+        "keyword_detected": "eval(",
+        "code_snippet": "code = \"result = eval(user_input)\""
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 523,
+        "keyword_detected": "exec(",
+        "code_snippet": "def test_detects_exec(self):"
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 524,
+        "keyword_detected": "exec(",
+        "code_snippet": "code = \"exec(compile(source, '<string>', 'exec'))\""
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 579,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "code = \"import base64\\nbase64.b64decode(encoded)\""
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 606,
+        "keyword_detected": "eval(",
+        "code_snippet": "\"\"\"AST parsing should not flag eval() inside comments.\"\"\""
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 607,
+        "keyword_detected": "eval(",
+        "code_snippet": "code = \"# Don't use eval(user_input) — it's dangerous\\nresult = 42\""
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 614,
+        "keyword_detected": "eval(",
+        "code_snippet": "\"\"\"AST parsing should not flag eval() inside string literals.\"\"\""
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 615,
+        "keyword_detected": "eval(",
+        "code_snippet": "code = \"msg = 'You should avoid eval(x) in production'\""
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 627,
+        "keyword_detected": "eval(",
+        "code_snippet": "code = \"x = 1\\ny = 2\\nresult = eval('3')\""
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_api_and_extras.py",
+        "line": 898,
+        "keyword_detected": "eval(",
+        "code_snippet": "\"lines\": \"eval(user_input)\","
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_mcpguard.py",
+        "line": 157,
+        "keyword_detected": "exec(",
+        "code_snippet": "child_process.exec(`ls ${userInput}`, (err, stdout) => {"
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_owasp_mcp.py",
+        "line": 346,
+        "keyword_detected": "exec(",
+        "code_snippet": "const m = /a+/.exec(s);"
+      },
+      {
+        "file": "axiom_scan-0.6.0/tests/test_threat_model.py",
+        "line": 701,
+        "keyword_detected": "eval(",
+        "code_snippet": "\"findings\": [{\"severity\": \"critical\", \"category\": \"code_execution\", \"title\": \"eval() on input\","
+      }
+    ]
+  },
+  {
+    "package_name": "rag-shield",
+    "checked_at": "2026-11-26T01:11:28.866127",
+    "download_url": "https://files.pythonhosted.org/packages/ae/fb/e96311a4723c65cb67fdd34635b824f5c6a663095c27175fe0ec6bdd7ab4/rag_shield-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "rag_shield-0.1.0/tests/test_core.py",
+        "line": 643,
+        "keyword_detected": "eval(",
+        "code_snippet": "def test_the_editor_and_version_are_signed_into_each_chunk_and_returned_at_retrieval(self):"
+      }
+    ]
+  },
+  {
+    "package_name": "bunko",
+    "checked_at": "2026-11-26T01:11:29.101862",
+    "download_url": "https://files.pythonhosted.org/packages/af/e0/26099c99cc6ab4d2aacb6eec319a22f22afcffa4396e806a645d5e007cf1/bunko-0.3.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "bunko-0.3.0/bunko/contents.py",
+        "line": 139,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "process = subprocess.Popen("
+      },
+      {
+        "file": "bunko-0.3.0/tests/test_server.py",
+        "line": 377,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with socket.socket() as taken:"
+      }
+    ]
   }
 ]
