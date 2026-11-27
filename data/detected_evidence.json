@@ -64982,5 +64982,19 @@
         "code_snippet": "with socket.socket() as taken:"
       }
     ]
+  },
+  {
+    "package_name": "hpc-core",
+    "checked_at": "2026-11-27T01:10:19.061778",
+    "download_url": "https://files.pythonhosted.org/packages/2e/f3/ab1e6661ec56f4e5e122830dad2de65e62192e02fc52b4cff3ed563cf06a/hpc_core-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "hpc_core-0.1.0/tests/test_docs_examples.py",
+        "line": 27,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(compile(block, f\"{name}#block{number}\", \"exec\"), namespace)"
+      }
+    ]
   }
 ]
