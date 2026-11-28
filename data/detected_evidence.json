@@ -64996,5 +64996,19 @@
         "code_snippet": "exec(compile(block, f\"{name}#block{number}\", \"exec\"), namespace)"
       }
     ]
+  },
+  {
+    "package_name": "awdeck",
+    "checked_at": "2026-11-28T22:59:19.163890",
+    "download_url": "https://files.pythonhosted.org/packages/82/ec/e052cd56e3576d1c8d7019733523662e055251564dac423456aca5af1870/awdeck-0.1.1.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "awdeck-0.1.1/awdeck/narrate.py",
+        "line": 126,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "out.write_bytes(base64.b64decode(b64))"
+      }
+    ]
   }
 ]
