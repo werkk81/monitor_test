@@ -65010,5 +65010,679 @@
         "code_snippet": "out.write_bytes(base64.b64decode(b64))"
       }
     ]
+  },
+  {
+    "package_name": "qrvc",
+    "checked_at": "2026-11-29T23:22:26.857344",
+    "download_url": "https://files.pythonhosted.org/packages/92/91/3113a47be513961ea39f852bde2c9dbff1a84ebf541c70bcb985b8bc7a94/qrvc-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "qrvc-0.1.0/tests/test_board.py",
+        "line": 37,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "self.srv = socket.socket()"
+      }
+    ]
+  },
+  {
+    "package_name": "sqlingpl",
+    "checked_at": "2026-11-29T23:22:27.174146",
+    "download_url": "https://files.pythonhosted.org/packages/93/1d/aeb13610525a4daf7a614bad21d9387d418401de8ab2d35b5eba5945ad28/sqlingpl-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/adapters.py",
+        "line": 2656,
+        "keyword_detected": "exec(",
+        "code_snippet": "\"\"\"Use pgLite's ``exec()`` (multi-statement, no params) for the"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/adapters.py",
+        "line": 2662,
+        "keyword_detected": "exec(",
+        "code_snippet": "engine.connection.exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 314,
+        "keyword_detected": "exec(",
+        "code_snippet": "def _exec(self, sql, params=None, **kwargs):"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 354,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_DDL % self.table(TABLE), internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 380,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_COMMENT_DDL % self.table(COMMENT_TABLE),"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 389,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 393,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 401,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 409,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 415,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 418,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 427,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 440,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec(sql, params, fetch=True, internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 448,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_TEMP_DDL % self.table(TEMP_TABLE), internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 455,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_TRIGGER_DDL % self.table(TRIGGER_TABLE),"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 473,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 476,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 500,
+        "keyword_detected": "exec(",
+        "code_snippet": "existing = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 503,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 520,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 523,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 535,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 555,
+        "keyword_detected": "exec(",
+        "code_snippet": "counts = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 562,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 576,
+        "keyword_detected": "exec(",
+        "code_snippet": "existing = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 579,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 588,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 592,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 602,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 607,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 616,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 628,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_LINK_DDL % self.table(LINK_TABLE), internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 636,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE name = ?\" % table,"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 638,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 648,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 651,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE name = ?\" % table,"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 658,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 666,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_USER_DDL % self.table(USER_TABLE), internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 681,
+        "keyword_detected": "exec(",
+        "code_snippet": "existing = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 686,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE username = ?\" % table,"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 689,
+        "keyword_detected": "exec(",
+        "code_snippet": "next_id = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 693,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 704,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 707,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE username = ?\" % table,"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 714,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 724,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 734,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_ROLE_DDL % self.table(ROLE_TABLE), internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 745,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE role = ?\" % table, [upper])"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 746,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 759,
+        "keyword_detected": "exec(",
+        "code_snippet": "is_user = self._exec(\"SELECT 1 FROM %s WHERE username = ?\""
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 764,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"UPDATE %s SET grantee_type = 'ROLE' WHERE grantee = ?\""
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 775,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 779,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE role = ?\" % table, [upper])"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 782,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 784,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 793,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_CONTEXT_DDL % self.table(CONTEXT_TABLE), internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 806,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE namespace = ?\" % table, [ns])"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 807,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 819,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec(\"SELECT 1 FROM %s WHERE namespace = ?\" % table,"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 823,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE namespace = ?\" % table, [ns])"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 828,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 836,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 843,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 851,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 861,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_GRANT_DDL % self.table(GRANT_TABLE), internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 886,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 892,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 906,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 917,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 932,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 940,
+        "keyword_detected": "exec(",
+        "code_snippet": "found = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 951,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(_VIEW_DDL % self.table(VIEW_TABLE), internal=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 961,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE view_name = ?\" % table,"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 963,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 972,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1013,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"ALTER TABLE %s ADD COLUMN %s %s\" % (table, column, declaration),"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1032,
+        "keyword_detected": "exec(",
+        "code_snippet": "held = self._exec(\"SELECT type FROM %s WHERE name = ?\" % self.table(TABLE), [key], fetch=True)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1042,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"UPDATE %s SET name = ? WHERE name = ?\" % self.table(TABLE),"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1047,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1051,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1062,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE name = ? AND type = ?\" % self.table(TABLE), [key, object_type])"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1065,
+        "keyword_detected": "exec(",
+        "code_snippet": "self._exec(\"DELETE FROM %s WHERE name = ?\" % self.table(TABLE),"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1083,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1087,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1099,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1111,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec(\"SELECT name, type, owner FROM %s WHERE owner IS NOT NULL\""
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1139,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1154,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec("
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/catalog.py",
+        "line": 1167,
+        "keyword_detected": "exec(",
+        "code_snippet": "result = self._exec(\"SELECT name FROM %s WHERE name IN (?, ?) AND type = 'TRIGGER'\""
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/packages.py",
+        "line": 2318,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "return _base64.b64decode(data, validate=False)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/packages.py",
+        "line": 3153,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "raw = _base64.b64decode(text)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/packages.py",
+        "line": 3228,
+        "keyword_detected": "eval(",
+        "code_snippet": "parsed = _ast.literal_eval(text)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/pglite_bridge.py",
+        "line": 16,
+        "keyword_detected": "exec(",
+        "code_snippet": "def exec(self, sql: str) -> list[dict]: ..."
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/pglite_bridge.py",
+        "line": 209,
+        "keyword_detected": "exec(",
+        "code_snippet": "def exec(self, sql: str) -> List[Dict[str, Any]]:"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/pglite_bridge.py",
+        "line": 298,
+        "keyword_detected": "exec(",
+        "code_snippet": "def on_exec(self, pattern: str,"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/pglite_bridge.py",
+        "line": 314,
+        "keyword_detected": "exec(",
+        "code_snippet": "def exec(self, sql):"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/pglite_bridge.py",
+        "line": 353,
+        "keyword_detected": "exec(",
+        "code_snippet": "def exec(self, sql):"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/pglite_bridge.py",
+        "line": 417,
+        "keyword_detected": "exec(",
+        "code_snippet": "def exec(self, sql):"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/pglite_bridge.py",
+        "line": 418,
+        "keyword_detected": "exec(",
+        "code_snippet": "promise = self._pglite.exec(sql)"
+      },
+      {
+        "file": "sqlingpl-0.1.0/sqlingpl/sql_functions.py",
+        "line": 1120,
+        "keyword_detected": "base64.b64decode",
+        "code_snippet": "return base64.b64decode(inner).hex().upper()"
+      },
+      {
+        "file": "sqlingpl-0.1.0/tests/test_settings.py",
+        "line": 459,
+        "keyword_detected": "exec(",
+        "code_snippet": "def test_autoprint_shows_binds_after_exec(session):"
+      },
+      {
+        "file": "sqlingpl-0.1.0/tests/test_supplied_packages.py",
+        "line": 900,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "srv = _socket.socket(_socket.AF_INET, _socket.SOCK_STREAM)"
+      }
+    ]
+  },
+  {
+    "package_name": "pnps",
+    "checked_at": "2026-11-29T23:22:27.407767",
+    "download_url": "https://files.pythonhosted.org/packages/4b/8e/997761d1d6fc7a031d64db240d1c4295615e51b0540032752ecf27bf2bb4/pnps-0.2.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "pnps-0.2.0/tests/test_pulse.py",
+        "line": 49,
+        "keyword_detected": "eval(",
+        "code_snippet": "def test_energy_functionals_parseval():"
+      }
+    ]
+  },
+  {
+    "package_name": "doppelcode",
+    "checked_at": "2026-11-29T23:22:28.023413",
+    "download_url": "https://files.pythonhosted.org/packages/4d/b9/a8ba2f25f0c2062d32dfc0a78df3d47e0cbf5c0eff2da13948d2060b2501/doppelcode-0.7.0b5.post1.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "doppelcode-0.7.0b5.post1/tests/test_pilot_round2.py",
+        "line": 108,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(compile(text, \"twin.py\", \"exec\"), ns)                  # the twin still works"
+      },
+      {
+        "file": "doppelcode-0.7.0b5.post1/tests/test_secrets.py",
+        "line": 228,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(compile(dummies, \"doppel_secrets.py\", \"exec\"), ns)"
+      },
+      {
+        "file": "doppelcode-0.7.0b5.post1/tests/test_withhold.py",
+        "line": 234,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(compile(src, \"twin.py\", \"exec\"), ns)"
+      }
+    ]
   }
 ]
