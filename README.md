@@ -1,5 +1,3 @@
-# monitor_test
-
 # PyPI Anti-Malware Monitor & Evidence Collector
 
 > **공급망 공격(Supply Chain Attack) 대응을 위한 오픈소스 패키지 실시간 정찰 및 악성 의심 근거(Evidence) 자동 수집 시스템**
