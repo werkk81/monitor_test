@@ -65684,5 +65684,187 @@
         "code_snippet": "exec(compile(src, \"twin.py\", \"exec\"), ns)"
       }
     ]
+  },
+  {
+    "package_name": "niceextract",
+    "checked_at": "2026-12-01T07:56:20.590093",
+    "download_url": "https://files.pythonhosted.org/packages/fd/09/011d6254337f78b8db02110f9260f69ffd3520cbf89aa8b9eda218dd9021/niceextract-0.1.0a1.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "niceextract-0.1.0a1/scripts/analysis_smoke.py",
+        "line": 723,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with patch.dict(os.environ, {}, clear=True), patch(\"socket.socket.connect\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/analysis_smoke.py",
+        "line": 724,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "patch(\"socket.socket.connect_ex\", blocked), patch(\"socket.create_connection\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/format_recovery_smoke.py",
+        "line": 304,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "patch(\"socket.socket.connect\", blocked), patch(\"socket.socket.connect_ex\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/simple_task_smoke.py",
+        "line": 173,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with patch.dict(os.environ, environment, clear=True), patch('socket.socket.connect', blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/simple_task_smoke.py",
+        "line": 174,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "patch('socket.socket.connect_ex', blocked), patch('socket.create_connection', blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/table_entry_smoke.py",
+        "line": 165,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with patch.dict(os.environ, environment, clear=True), patch('socket.socket.connect', blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/table_entry_smoke.py",
+        "line": 166,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "patch('socket.socket.connect_ex', blocked), patch('socket.create_connection', blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/table_results_smoke.py",
+        "line": 104,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with patch(\"socket.socket.connect\", blocked), patch(\"socket.socket.connect_ex\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/table_window_smoke.py",
+        "line": 167,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with patch.dict(os.environ, environment, clear=True), patch(\"socket.socket.connect\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/table_window_smoke.py",
+        "line": 168,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "patch(\"socket.socket.connect_ex\", blocked), patch(\"socket.create_connection\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/user_entry_smoke.py",
+        "line": 78,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "patch(\"socket.socket.connect\", blocked), patch(\"socket.create_connection\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/verification_recovery_smoke.py",
+        "line": 270,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "with patch.dict(os.environ, env, clear=True), patch(\"socket.socket.connect\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/scripts/verification_recovery_smoke.py",
+        "line": 271,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "patch(\"socket.socket.connect_ex\", blocked), patch(\"socket.create_connection\", blocked), \\"
+      },
+      {
+        "file": "niceextract-0.1.0a1/src/niceextract/jev_backend.py",
+        "line": 80,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(compile(path.read_bytes(), str(path), \"exec\"), module.__dict__)"
+      },
+      {
+        "file": "niceextract-0.1.0a1/tests/test_cli_output_dir.py",
+        "line": 31,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "monkeypatch.setattr(socket.socket, \"connect\", forbidden)"
+      },
+      {
+        "file": "niceextract-0.1.0a1/tests/test_expert_review_cli.py",
+        "line": 18,
+        "keyword_detected": "socket.socket",
+        "code_snippet": "monkeypatch.setattr(socket.socket, \"connect\", forbid)"
+      }
+    ]
+  },
+  {
+    "package_name": "envbridge",
+    "checked_at": "2026-12-01T07:56:20.628839",
+    "download_url": "https://files.pythonhosted.org/packages/c4/fb/62d74ef300e5e212a36dc76d1b29dbb55df2d3545f41182454d3ee1f0f00/envbridge-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "envbridge-0.1.0/envbridge/__init__.py",
+        "line": 68,
+        "keyword_detected": "eval(",
+        "code_snippet": "try: standalone=ast.literal_eval(segment)==value"
+      },
+      {
+        "file": "envbridge-0.1.0/tests/test_convert.py",
+        "line": 30,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec(converted,values)"
+      }
+    ]
+  },
+  {
+    "package_name": "gcc-env",
+    "checked_at": "2026-12-01T07:56:20.657681",
+    "download_url": "https://files.pythonhosted.org/packages/60/c5/158b5857cbd6d64c8acb935dd55a2e3a01c359f9f4c1fff2731f6a49d922/gcc_env-0.3.2.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "gcc_env-0.3.2/src/gcc_env/bootstrap.py",
+        "line": 100,
+        "keyword_detected": "exec(",
+        "code_snippet": "def _chmod_exec(path: Path) -> None:"
+      },
+      {
+        "file": "gcc_env-0.3.2/src/gcc_env/bootstrap.py",
+        "line": 357,
+        "keyword_detected": "exec(",
+        "code_snippet": "_chmod_exec(temp)"
+      },
+      {
+        "file": "gcc_env-0.3.2/tests/test_envs_lock.py",
+        "line": 182,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "process = subprocess.Popen([sys.executable, \"-c\", \"pass\"])"
+      },
+      {
+        "file": "gcc_env-0.3.2/tests/test_shell_hooks.py",
+        "line": 99,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "proc = subprocess.Popen([sys.executable, \"-c\", \"pass\"])"
+      },
+      {
+        "file": "gcc_env-0.3.2/tests/test_util.py",
+        "line": 405,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "child = subprocess.Popen([sys.executable, \"-c\", \"pass\"])"
+      },
+      {
+        "file": "gcc_env-0.3.2/tests/test_util.py",
+        "line": 414,
+        "keyword_detected": "subprocess.Popen",
+        "code_snippet": "child = subprocess.Popen([sys.executable, \"-c\", \"pass\"])"
+      }
+    ]
+  },
+  {
+    "package_name": "typeguard-jupiter",
+    "checked_at": "2026-12-01T07:56:20.685597",
+    "download_url": "https://files.pythonhosted.org/packages/a3/a8/c22ad8e1957e2db4946722ab21a08398db2671591afd3b8efd0bb5d5c626/typeguard_jupiter-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "evidences": [
+      {
+        "file": "typeguard_jupiter-0.1.0/tests/test_typeguard_jupiter.py",
+        "line": 32,
+        "keyword_detected": "exec(",
+        "code_snippet": "exec("
+      }
+    ]
   }
 ]
