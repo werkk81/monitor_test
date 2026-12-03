@@ -152,5 +152,163 @@
       "EXFIL_ENDPOINT"
     ],
     "note": "오프라인 재분류 (저장된 스니펫 기준)"
+  },
+  {
+    "package_name": "iturai-qix",
+    "checked_at": "2026-12-03T19:06:10.032341",
+    "download_url": "https://files.pythonhosted.org/packages/b6/7c/e12a54d416c2c718b8b18566e30f25230edaf802e1f3eccacf2e1ed3916d/iturai_qix-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 11,
+    "matched_rules": [
+      "INSTALL_HOOK",
+      "SENSITIVE_PATH"
+    ],
+    "evidences": [
+      {
+        "file": "iturai_qix-0.1.0/python/tnd/model_runner.py",
+        "line": 329,
+        "rule": "SENSITIVE_PATH",
+        "description": "자격증명/브라우저/지갑 등 민감 파일 경로 접근",
+        "code_snippet": "\"\"\"Make this thread's current CUDA device the runner's device."
+      },
+      {
+        "file": "iturai_qix-0.1.0/python/tnd/models/deepseek_v4_weights.py",
+        "line": 148,
+        "rule": "SENSITIVE_PATH",
+        "description": "자격증명/브라우저/지갑 등 민감 파일 경로 접근",
+        "code_snippet": "\"\"\"The rank-local state dict of a V4 stack built at world ``tp.world``"
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 108,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "out = subprocess.run("
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 176,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "os.environ.get(\"CUDACXX\"),"
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 187,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "return os.environ.get(\"CMAKE_BUILD_PARALLEL_LEVEL\") or str(os.cpu_count() or 1)"
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 212,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "out = subprocess.run([python, \"-c\", code], check=True, capture_output=True, text=True)"
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 230,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "out = subprocess.run([python, \"-c\", code], check=True, capture_output=True, text=True)"
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 384,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "subprocess.run(args, check=True)"
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 400,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "subprocess.run("
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 524,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "out = subprocess.run([\"ldd\", str(lib)], capture_output=True, text=True).stdout"
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 177,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "os.path.join(os.environ[\"CUDA_HOME\"], \"bin\", \"nvcc\") if os.environ.get(\"CUDA_HOME\") else None,"
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 386,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "help_out = subprocess.run("
+      },
+      {
+        "file": "iturai_qix-0.1.0/setup.py",
+        "line": 410,
+        "rule": "INSTALL_HOOK",
+        "description": "setup.py에서 설치 시점에 명령 실행/네트워크 접근",
+        "code_snippet": "for pattern in TARGET_FILES.get(target, ()):"
+      }
+    ]
+  },
+  {
+    "package_name": "shell-ask",
+    "checked_at": "2026-12-03T19:06:10.140977",
+    "download_url": "https://files.pythonhosted.org/packages/9c/a9/0bf8849591816b4f766d4d318a7d7670ef07802efa8821834224481cf83d/shell_ask-0.2.1.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 9,
+    "matched_rules": [
+      "DOWNLOAD_EXEC",
+      "SHELL_COMMAND"
+    ],
+    "evidences": [
+      {
+        "file": "shell_ask-0.2.1/src/ask_cli/cli.py",
+        "line": 136,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "result = subprocess.run("
+      },
+      {
+        "file": "shell_ask-0.2.1/src/ask_cli/providers.py",
+        "line": 52,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "\"ollama is not installed. Install it first:\\n\""
+      }
+    ]
+  },
+  {
+    "package_name": "se4cps-ask",
+    "checked_at": "2026-12-03T19:06:10.199126",
+    "download_url": "https://files.pythonhosted.org/packages/0c/f1/33f08908a5d707c5f3fcf04a297670ccd13b5a43f9070e3721020b6398ae/se4cps_ask-0.2.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 9,
+    "matched_rules": [
+      "DOWNLOAD_EXEC",
+      "SHELL_COMMAND"
+    ],
+    "evidences": [
+      {
+        "file": "se4cps_ask-0.2.0/src/ask_cli/cli.py",
+        "line": 136,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "result = subprocess.run(cmd, shell=True, capture_output=True, text=True)"
+      },
+      {
+        "file": "se4cps_ask-0.2.0/src/ask_cli/providers.py",
+        "line": 52,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "\"ollama is not installed. Install it first:\\n\""
+      }
+    ]
   }
 ]
