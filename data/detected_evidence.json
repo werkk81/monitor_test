@@ -310,5 +310,38 @@
         "code_snippet": "\"ollama is not installed. Install it first:\\n\""
       }
     ]
+  },
+  {
+    "package_name": "cindertrace",
+    "checked_at": "2026-12-13T07:05:55.292446",
+    "download_url": "https://files.pythonhosted.org/packages/41/d3/aef9ff518cce0820756d5f8fc2c879950f96332941d1d403ebd88c247f78/cindertrace-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 8,
+    "matched_rules": [
+      "DOWNLOAD_EXEC"
+    ],
+    "evidences": [
+      {
+        "file": "cindertrace-0.1.0/src/cindertrace/hunts/endpoint.py",
+        "line": 63,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "\"\"\"PowerShell started with an encoded command (-enc / -EncodedCommand), with the payload pulled out.\"\"\""
+      },
+      {
+        "file": "cindertrace-0.1.0/src/cindertrace/lab/scenarios.py",
+        "line": 116,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "\"ProcessCommandLine\": f\"powershell.exe -nop -w hidden -enc {encoded}\","
+      },
+      {
+        "file": "cindertrace-0.1.0/src/cindertrace/lab/scenarios.py",
+        "line": 125,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "\"InitiatingProcessCommandLine\": f\"powershell.exe -nop -w hidden -enc {encoded}\","
+      }
+    ]
   }
 ]
