@@ -343,5 +343,81 @@
         "code_snippet": "\"InitiatingProcessCommandLine\": f\"powershell.exe -nop -w hidden -enc {encoded}\","
       }
     ]
+  },
+  {
+    "package_name": "open-vision-ai",
+    "checked_at": "2026-12-16T23:36:16.003354",
+    "download_url": "https://files.pythonhosted.org/packages/a1/8a/bef757db77b23a74215d4ac2a187e36607d5d3f68760f7b1e70069cd8af2/open_vision_ai-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 9,
+    "matched_rules": [
+      "DOWNLOAD_EXEC",
+      "SHELL_COMMAND"
+    ],
+    "evidences": [
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/cli.py",
+        "line": 541,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "console.print(\"[red]Claude Code no está instalado.[/] Instálalo con:\\n\""
+      },
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/deps.py",
+        "line": 80,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "system = platform.system()"
+      },
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/llm/claude_code_provider.py",
+        "line": 106,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "raise LLMError(\"Claude Code is not installed. Install it with: \""
+      },
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/tools/code.py",
+        "line": 127,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "proc = subprocess.run(command, shell=True, capture_output=True, text=True,"
+      },
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/tools/net_tools.py",
+        "line": 61,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "flag = \"-n\" if platform.system() == \"Windows\" else \"-c\""
+      },
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/tools/sys_tools.py",
+        "line": 146,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "system = platform.system()"
+      },
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/tools/sys_tools.py",
+        "line": 193,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "system = platform.system()"
+      },
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/tools/system.py",
+        "line": 73,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "system = platform.system()"
+      },
+      {
+        "file": "open_vision_ai-0.1.0/src/openvision/tools/system.py",
+        "line": 22,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "\"os\": f\"{platform.system()} {platform.release()}\","
+      }
+    ]
   }
 ]
