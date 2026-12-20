@@ -419,5 +419,24 @@
         "code_snippet": "\"os\": f\"{platform.system()} {platform.release()}\","
       }
     ]
+  },
+  {
+    "package_name": "toolfence-gate",
+    "checked_at": "2026-12-20T20:48:42.867975",
+    "download_url": "https://files.pythonhosted.org/packages/3b/f7/9369d0736c3fcf4aef320494b63633b95aab873922216fd1911f98898820/toolfence_gate-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 8,
+    "matched_rules": [
+      "EXFIL_ENDPOINT"
+    ],
+    "evidences": [
+      {
+        "file": "toolfence_gate-0.1.0/backend/notify.py",
+        "line": 509,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "url = f\"https://api.telegram.org/bot{token}/sendMessage\""
+      }
+    ]
   }
 ]
