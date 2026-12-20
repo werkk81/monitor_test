@@ -438,5 +438,32 @@
         "code_snippet": "url = f\"https://api.telegram.org/bot{token}/sendMessage\""
       }
     ]
+  },
+  {
+    "package_name": "claude-code-session-tools",
+    "checked_at": "2026-12-20T23:55:42.082208",
+    "download_url": "https://files.pythonhosted.org/packages/cf/36/bfdd0c396bd09fa261102dbcac74e2ffdbab83e27b63ce9ecc60a9a946ca/claude_code_session_tools-5.0.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 13,
+    "matched_rules": [
+      "DOWNLOAD_EXEC",
+      "SENSITIVE_PATH"
+    ],
+    "evidences": [
+      {
+        "file": "claude_code_session_tools-5.0.0/src/cc_session_tools/lib/bun_tools.py",
+        "line": 16,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "BUN_INSTALL_COMMAND = \"curl -fsSL https://bun.sh/install | bash\""
+      },
+      {
+        "file": "claude_code_session_tools-5.0.0/src/hooks/bash_security_review.py",
+        "line": 73,
+        "rule": "SENSITIVE_PATH",
+        "description": "자격증명/브라우저/지갑 등 민감 파일 경로 접근",
+        "code_snippet": "(re.compile(r\"(\\.ssh|\\bid_rsa|\\bid_ed25519|\\.aws/credentials|\\.netrc)\"), \"credentials path\"),"
+      }
+    ]
   }
 ]
