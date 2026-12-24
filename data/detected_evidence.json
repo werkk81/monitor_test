@@ -465,5 +465,40 @@
         "code_snippet": "(re.compile(r\"(\\.ssh|\\bid_rsa|\\bid_ed25519|\\.aws/credentials|\\.netrc)\"), \"credentials path\"),"
       }
     ]
+  },
+  {
+    "package_name": "youcisla-swarm",
+    "checked_at": "2026-12-24T02:42:07.418721",
+    "download_url": "https://files.pythonhosted.org/packages/98/cb/e58dd7ce0f3c265895f93d5a64e07b39e8c30c0ca5b8f7735229121c204a/youcisla_swarm-0.8.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 14,
+    "matched_rules": [
+      "DOWNLOAD_EXEC",
+      "SENSITIVE_PATH",
+      "SHELL_COMMAND"
+    ],
+    "evidences": [
+      {
+        "file": "youcisla_swarm-0.8.0/youcisla_swarm/eval.py",
+        "line": 88,
+        "rule": "SHELL_COMMAND",
+        "description": "shell=True 또는 os.system/os.popen 사용",
+        "code_snippet": "proc = subprocess.run("
+      },
+      {
+        "file": "youcisla_swarm-0.8.0/youcisla_swarm/policy.py",
+        "line": 373,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "_DOWNLOADERS = {\"curl\", \"wget\", \"iwr\", \"irm\", \"invoke-webrequest\", \"invoke-restmethod\"}"
+      },
+      {
+        "file": "youcisla_swarm-0.8.0/youcisla_swarm/policy.py",
+        "line": 393,
+        "rule": "SENSITIVE_PATH",
+        "description": "자격증명/브라우저/지갑 등 민감 파일 경로 접근",
+        "code_snippet": "r\"(?:^|[\\\\/@=])(?:\""
+      }
+    ]
   }
 ]
