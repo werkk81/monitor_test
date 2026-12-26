@@ -500,5 +500,24 @@
         "code_snippet": "r\"(?:^|[\\\\/@=])(?:\""
       }
     ]
+  },
+  {
+    "package_name": "allpath-trade",
+    "checked_at": "2026-12-26T02:20:00.874920",
+    "download_url": "https://files.pythonhosted.org/packages/52/04/2033d208b152836d1148c3b8152b5a6ac4f00754c1010f0dad31d6200f46/allpath_trade-2.0.1.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 8,
+    "matched_rules": [
+      "EXFIL_ENDPOINT"
+    ],
+    "evidences": [
+      {
+        "file": "allpath_trade-2.0.1/allpath_trade/telegram.py",
+        "line": 71,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "_API_URL = \"https://api.telegram.org/bot{token}/{method}\""
+      }
+    ]
   }
 ]
