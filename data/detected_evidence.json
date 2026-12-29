@@ -519,5 +519,99 @@
         "code_snippet": "_API_URL = \"https://api.telegram.org/bot{token}/{method}\""
       }
     ]
+  },
+  {
+    "package_name": "silex-httpx",
+    "checked_at": "2026-12-29T22:52:59.774622",
+    "download_url": "https://files.pythonhosted.org/packages/a0/49/9811e838e081c36f0edd33c78340133f98832fc2f338fab1143eb9fbd522/silex_httpx-0.1.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 8,
+    "matched_rules": [
+      "EXFIL_ENDPOINT"
+    ],
+    "evidences": [
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/client.py",
+        "line": 579,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "has_profile = \"requestBindingProfile\" in extra"
+      },
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/client.py",
+        "line": 580,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "has_params = \"requestBindingParams\" in extra"
+      },
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/client.py",
+        "line": 593,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "params = extra[\"requestBindingParams\"]"
+      },
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/client.py",
+        "line": 588,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "if extra[\"requestBindingProfile\"] != \"http:1\":"
+      },
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/client.py",
+        "line": 596,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "\"Missing requestBindingParams.headers array\","
+      },
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/client.py",
+        "line": 590,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "f'Unsupported HTTP requestBindingProfile: {extra[\"requestBindingProfile\"]}',"
+      },
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/client.py",
+        "line": 590,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "f'Unsupported HTTP requestBindingProfile: {extra[\"requestBindingProfile\"]}',"
+      },
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/crypto_nano.py",
+        "line": 533,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "raise ValueError(f\"Unsupported requestBinding URL scheme: {parts.scheme}\")"
+      },
+      {
+        "file": "silex_httpx-0.1.0/src/silex_httpx/crypto_nano.py",
+        "line": 568,
+        "rule": "EXFIL_ENDPOINT",
+        "description": "데이터 유출용 엔드포인트 (Discord/Telegram 웹훅, webhook.site 등)",
+        "code_snippet": "raise ValueError(\"http:1 requestBindingParams.headers MUST NOT contain payment-signature\")"
+      }
+    ]
+  },
+  {
+    "package_name": "koda-mcp-security",
+    "checked_at": "2026-12-29T22:53:00.046032",
+    "download_url": "https://files.pythonhosted.org/packages/10/c8/6aebcdb5b938427e7a4b2198ac0a2e97cd23c4ecba0bdc4104246636a53a/koda_mcp_security-0.4.0.tar.gz",
+    "decision": "SUSPICIOUS",
+    "score": 8,
+    "matched_rules": [
+      "DOWNLOAD_EXEC"
+    ],
+    "evidences": [
+      {
+        "file": "koda_mcp_security-0.4.0/src/koda_core/checks/dependencies.py",
+        "line": 24,
+        "rule": "DOWNLOAD_EXEC",
+        "description": "원격 파일을 받아 바로 실행하는 셸 명령 (curl|sh, powershell -enc 등)",
+        "code_snippet": "r\"\\b(?:curl|wget)\\b.+\\|\\s*(?:sudo\\s+(?:-\\S+\\s+)*)?(?:sh|bash|zsh|python3?|ruby|node|perl)\\b(?![ \\t]+-[cme]\\b)|\""
+      }
+    ]
   }
 ]
